@@ -10,6 +10,7 @@ export function renderHelloWorld() {
     <main>
       <h1>Hello, world!</h1>
       <p>Built by the reusable pipeline-automation workflow.</p>
+      <p>Every integration update runs the development pipeline.</p>
     </main>
   </body>
 </html>
