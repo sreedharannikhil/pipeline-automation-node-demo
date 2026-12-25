@@ -1,0 +1,26 @@
+name: Node dev build
+
+on:
+  push:
+    branches:
+      - integration
+  workflow_dispatch:
+    inputs:
+      app_ref:
+        description: Application branch, tag, or commit SHA to build
+        required: false
+        default: integration
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    uses: sreedharannikhil/pipeline-automation/.github/workflows/node-build.yml@master
+    with:
+      app_repository: ${{ github.repository }}
+      app_ref: ${{ github.event_name == 'workflow_dispatch' && inputs.app_ref || github.sha }}
+      node_version: "22"
+    permissions:
+      contents: read
