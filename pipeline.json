@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "application": {
+    "name": "pipeline-automation-node-demo",
+    "runtime": "node"
+  },
+  "build": {
+    "nodeVersion": "22",
+    "artifactPath": "dist"
+  },
+  "deployment": {
+    "dev": {
+      "enabled": false
+    },
+    "production": {
+      "enabled": false
+    }
+  }
+}
